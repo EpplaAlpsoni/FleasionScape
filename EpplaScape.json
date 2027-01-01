@@ -411,7 +411,7 @@
                     120427201424782
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Celestial4x4.png"
                 },
                 {
@@ -420,7 +420,7 @@
                     135518076656619
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/CelestialCircle.png"
                 },
                 {
@@ -429,7 +429,7 @@
                     130180746616853
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/CelestialText.png"
                 },
                 {
@@ -438,7 +438,7 @@
                     75155743723018
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Ring1.png"
                 },
                 {
@@ -447,7 +447,7 @@
                     80108560007745
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Ring2.png"
                 },
                 {
@@ -456,7 +456,7 @@
                     87918571663138
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Ring3.png"
                 },
                 {
@@ -465,7 +465,7 @@
                     121912560842865
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Ring4.png"
                 },
                 {
@@ -474,7 +474,7 @@
                     77872214604942
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/IntroRing1.png"
                 },
                 {
@@ -483,7 +483,7 @@
                     140513805731623
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/IntroRing2.png"
                 },
                 {
@@ -496,7 +496,7 @@
                     128975074080545
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Celestial2x2.png"
                 },
                 {
@@ -505,7 +505,7 @@
                     92399944227029
                   ],
                   "mode": "cdn",
-                  "enabled": true,
+                  "enabled": false,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Celestial1x1.png"
                 }
               ]
@@ -619,7 +619,7 @@
                     120427201424782
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/DidiCamel2x2.png"
                 },
                 {
@@ -628,7 +628,7 @@
                     135518076656619
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/CelestialCircle.png"
                 },
                 {
@@ -637,7 +637,7 @@
                     130180746616853
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/CelestialText.png"
                 },
                 {
@@ -646,7 +646,7 @@
                     75155743723018
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/Ring1.png"
                 },
                 {
@@ -655,7 +655,7 @@
                     80108560007745
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/Ring2.png"
                 },
                 {
@@ -664,7 +664,7 @@
                     87918571663138
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/Ring3.png"
                 },
                 {
@@ -673,7 +673,7 @@
                     121912560842865
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/Ring4.png"
                 },
                 {
@@ -682,7 +682,7 @@
                     77872214604942
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/IntroRing1.png"
                 },
                 {
@@ -691,7 +691,7 @@
                     140513805731623
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/IntroRing2.png"
                 },
                 {
@@ -704,7 +704,7 @@
                     128975074080545
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/DidiCamel2x2.png"
                 },
                 {
@@ -713,7 +713,7 @@
                     92399944227029
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/DidiCamel1x1.png"
                 },
                 {
