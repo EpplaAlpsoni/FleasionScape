@@ -407,7 +407,7 @@
               ],
               "mode": "cdn",
               "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Celestial4x4.png"
+              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Celestial4x4.png"
             },
             {
               "name": "Celestial / Aura",
@@ -416,7 +416,7 @@
               ],
               "mode": "cdn",
               "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/CelestialCircle.png"
+              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/CelestialCircle.png"
             },
             {
               "name": "Celestial / Text",
@@ -425,7 +425,7 @@
               ],
               "mode": "cdn",
               "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/CelestialText.png"
+              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/CelestialText.png"
             },
             {
               "name": "Celestial / Roar1",
@@ -434,7 +434,7 @@
               ],
               "mode": "cdn",
               "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Ring1.png"
+              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Ring1.png"
             },
             {
               "name": "Celestial / Roar2",
@@ -443,7 +443,7 @@
               ],
               "mode": "cdn",
               "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Ring2.png"
+              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Ring2.png"
             },
             {
               "name": "Celestial / Ring1",
@@ -452,7 +452,7 @@
               ],
               "mode": "cdn",
               "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Ring3.png"
+              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Ring3.png"
             },
             {
               "name": "Celestial / Ring2",
@@ -461,7 +461,7 @@
               ],
               "mode": "cdn",
               "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Ring4.png"
+              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Ring4.png"
             },
             {
               "name": "Celestial / IntroRing1",
@@ -470,7 +470,7 @@
               ],
               "mode": "cdn",
               "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/IntroRing1.png"
+              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/IntroRing1.png"
             },
             {
               "name": "Celestial / IntroRing2",
@@ -479,7 +479,7 @@
               ],
               "mode": "cdn",
               "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/IntroRing2.png"
+              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/IntroRing2.png"
             },
             {
               "name": "Celestial / 2 x 2",
@@ -492,7 +492,7 @@
               ],
               "mode": "cdn",
               "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Celestial2x2.png"
+              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Celestial2x2.png"
             },
             {
               "name": "Celestial / 1x1",
@@ -501,7 +501,7 @@
               ],
               "mode": "cdn",
               "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Celestial1x1.png"
+              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Celestial1x1.png"
             }
           ]
         },
