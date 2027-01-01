@@ -303,205 +303,429 @@
           "expanded": false,
           "children": [
             {
-              "name": "Celestial / 2 x 2 (Main)",
-              "replace_ids": [
-                126073513475217,
-                97008219528635,
-                101025060894942,
-                72071784231829,
-                132326548498465,
-                70847090252452,
-                125782714655015,
-                90707408394648,
-                96194770655802,
-                92870975546322,
-                84127144469488,
-                91394991603586,
-                104460639859297,
-                72399581725950,
-                103412952517784,
-                71156621560470,
-                131246668339280,
-                83378614747009,
-                105874923487759,
-                97952159677537,
-                90301515582481,
-                72911254958608,
-                139816697129660,
-                131177184880990,
-                74778216672508,
-                113340380359958,
-                95248853284825,
-                76676591300385,
-                102560220421095,
-                120770974244425,
-                107064357566933,
-                94638562868127,
-                110730062174004,
-                92795743247013,
-                81278082277627,
-                106670425795304,
-                76144851520289,
-                92119755085521,
-                84831879153882,
-                107716864389100,
-                103456087840878,
-                106158099280133,
-                117471741821597,
-                127301130865098,
-                124288292394259,
-                93667605020634,
-                112088782419457,
-                126296848378829,
-                126554232064449,
-                104149536300672,
-                75441838302521,
-                116991121501403,
-                75117404604515,
-                120564363385343,
-                84713021680188,
-                76638907634902,
-                129508001148656,
-                70602990805415,
-                83016676664075,
-                104361749140823,
-                73625170090552,
-                81999027606872,
-                104670918806530,
-                107924336095497,
-                124873680586842,
-                86737444533086,
-                92388505930092,
-                73967463263511,
-                130218672856364,
-                81948407225130,
-                108583111430216,
-                126382281246800,
-                129537448663834,
-                89878260337125,
-                93689376981330,
-                97268483301258,
-                133164996026809,
-                82240516487724,
-                74916611806140,
-                131482031358202,
-                78432978348925,
-                87206656025875,
-                106224186533171,
-                70732467374029,
-                71044539533723,
-                82817719617629,
-                101798446727941,
-                84260671752098,
-                81951534649855,
-                81291088001806,
-                134519973210023,
-                118073963654342,
-                102352712905281,
-                77426975936136,
-                137067111307541,
-                84978754222016,
-                76879009349946,
-                123923036918809,
-                120427201424782
-              ],
-              "mode": "cdn",
-              "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Celestial4x4.png"
+              "type": "group",
+              "name": "Nameless Deity",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Celestial / 2 x 2 (Main)",
+                  "replace_ids": [
+                    126073513475217,
+                    97008219528635,
+                    101025060894942,
+                    72071784231829,
+                    132326548498465,
+                    70847090252452,
+                    125782714655015,
+                    90707408394648,
+                    96194770655802,
+                    92870975546322,
+                    84127144469488,
+                    91394991603586,
+                    104460639859297,
+                    72399581725950,
+                    103412952517784,
+                    71156621560470,
+                    131246668339280,
+                    83378614747009,
+                    105874923487759,
+                    97952159677537,
+                    90301515582481,
+                    72911254958608,
+                    139816697129660,
+                    131177184880990,
+                    74778216672508,
+                    113340380359958,
+                    95248853284825,
+                    76676591300385,
+                    102560220421095,
+                    120770974244425,
+                    107064357566933,
+                    94638562868127,
+                    110730062174004,
+                    92795743247013,
+                    81278082277627,
+                    106670425795304,
+                    76144851520289,
+                    92119755085521,
+                    84831879153882,
+                    107716864389100,
+                    103456087840878,
+                    106158099280133,
+                    117471741821597,
+                    127301130865098,
+                    124288292394259,
+                    93667605020634,
+                    112088782419457,
+                    126296848378829,
+                    126554232064449,
+                    104149536300672,
+                    75441838302521,
+                    116991121501403,
+                    75117404604515,
+                    120564363385343,
+                    84713021680188,
+                    76638907634902,
+                    129508001148656,
+                    70602990805415,
+                    83016676664075,
+                    104361749140823,
+                    73625170090552,
+                    81999027606872,
+                    104670918806530,
+                    107924336095497,
+                    124873680586842,
+                    86737444533086,
+                    92388505930092,
+                    73967463263511,
+                    130218672856364,
+                    81948407225130,
+                    108583111430216,
+                    126382281246800,
+                    129537448663834,
+                    89878260337125,
+                    93689376981330,
+                    97268483301258,
+                    133164996026809,
+                    82240516487724,
+                    74916611806140,
+                    131482031358202,
+                    78432978348925,
+                    87206656025875,
+                    106224186533171,
+                    70732467374029,
+                    71044539533723,
+                    82817719617629,
+                    101798446727941,
+                    84260671752098,
+                    81951534649855,
+                    81291088001806,
+                    134519973210023,
+                    118073963654342,
+                    102352712905281,
+                    77426975936136,
+                    137067111307541,
+                    84978754222016,
+                    76879009349946,
+                    123923036918809,
+                    120427201424782
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Celestial4x4.png"
+                },
+                {
+                  "name": "Celestial / Aura",
+                  "replace_ids": [
+                    135518076656619
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/CelestialCircle.png"
+                },
+                {
+                  "name": "Celestial / Text",
+                  "replace_ids": [
+                    130180746616853
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/CelestialText.png"
+                },
+                {
+                  "name": "Celestial / Roar1",
+                  "replace_ids": [
+                    75155743723018
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Ring1.png"
+                },
+                {
+                  "name": "Celestial / Roar2",
+                  "replace_ids": [
+                    80108560007745
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Ring2.png"
+                },
+                {
+                  "name": "Celestial / Ring1",
+                  "replace_ids": [
+                    87918571663138
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Ring3.png"
+                },
+                {
+                  "name": "Celestial / Ring2",
+                  "replace_ids": [
+                    121912560842865
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Ring4.png"
+                },
+                {
+                  "name": "Celestial / IntroRing1",
+                  "replace_ids": [
+                    77872214604942
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/IntroRing1.png"
+                },
+                {
+                  "name": "Celestial / IntroRing2",
+                  "replace_ids": [
+                    140513805731623
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/IntroRing2.png"
+                },
+                {
+                  "name": "Celestial / 2 x 2",
+                  "replace_ids": [
+                    80647817729561,
+                    116226727751703,
+                    97325643000790,
+                    123310313419078,
+                    128975074080545
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Celestial2x2.png"
+                },
+                {
+                  "name": "Celestial / 1x1",
+                  "replace_ids": [
+                    92399944227029
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Celestial1x1.png"
+                }
+              ]
             },
             {
-              "name": "Celestial / Aura",
-              "replace_ids": [
-                135518076656619
-              ],
-              "mode": "cdn",
-              "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/CelestialCircle.png"
-            },
-            {
-              "name": "Celestial / Text",
-              "replace_ids": [
-                130180746616853
-              ],
-              "mode": "cdn",
-              "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/CelestialText.png"
-            },
-            {
-              "name": "Celestial / Roar1",
-              "replace_ids": [
-                75155743723018
-              ],
-              "mode": "cdn",
-              "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Ring1.png"
-            },
-            {
-              "name": "Celestial / Roar2",
-              "replace_ids": [
-                80108560007745
-              ],
-              "mode": "cdn",
-              "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Ring2.png"
-            },
-            {
-              "name": "Celestial / Ring1",
-              "replace_ids": [
-                87918571663138
-              ],
-              "mode": "cdn",
-              "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Ring3.png"
-            },
-            {
-              "name": "Celestial / Ring2",
-              "replace_ids": [
-                121912560842865
-              ],
-              "mode": "cdn",
-              "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Ring4.png"
-            },
-            {
-              "name": "Celestial / IntroRing1",
-              "replace_ids": [
-                77872214604942
-              ],
-              "mode": "cdn",
-              "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/IntroRing1.png"
-            },
-            {
-              "name": "Celestial / IntroRing2",
-              "replace_ids": [
-                140513805731623
-              ],
-              "mode": "cdn",
-              "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/IntroRing2.png"
-            },
-            {
-              "name": "Celestial / 2 x 2",
-              "replace_ids": [
-                80647817729561,
-                116226727751703,
-                97325643000790,
-                123310313419078,
-                128975074080545
-              ],
-              "mode": "cdn",
-              "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Celestial2x2.png"
-            },
-            {
-              "name": "Celestial / 1x1",
-              "replace_ids": [
-                92399944227029
-              ],
-              "mode": "cdn",
-              "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Celestial1x1.png"
+              "type": "group",
+              "name": "Didi Camel",
+              "expanded": false,
+              "children": [
+                {
+                  "name": "Celestial / 2 x 2 (Main)",
+                  "replace_ids": [
+                    126073513475217,
+                    97008219528635,
+                    101025060894942,
+                    72071784231829,
+                    132326548498465,
+                    70847090252452,
+                    125782714655015,
+                    90707408394648,
+                    96194770655802,
+                    92870975546322,
+                    84127144469488,
+                    91394991603586,
+                    104460639859297,
+                    72399581725950,
+                    103412952517784,
+                    71156621560470,
+                    131246668339280,
+                    83378614747009,
+                    105874923487759,
+                    97952159677537,
+                    90301515582481,
+                    72911254958608,
+                    139816697129660,
+                    131177184880990,
+                    74778216672508,
+                    113340380359958,
+                    95248853284825,
+                    76676591300385,
+                    102560220421095,
+                    120770974244425,
+                    107064357566933,
+                    94638562868127,
+                    110730062174004,
+                    92795743247013,
+                    81278082277627,
+                    106670425795304,
+                    76144851520289,
+                    92119755085521,
+                    84831879153882,
+                    107716864389100,
+                    103456087840878,
+                    106158099280133,
+                    117471741821597,
+                    127301130865098,
+                    124288292394259,
+                    93667605020634,
+                    112088782419457,
+                    126296848378829,
+                    126554232064449,
+                    104149536300672,
+                    75441838302521,
+                    116991121501403,
+                    75117404604515,
+                    120564363385343,
+                    84713021680188,
+                    76638907634902,
+                    129508001148656,
+                    70602990805415,
+                    83016676664075,
+                    104361749140823,
+                    73625170090552,
+                    81999027606872,
+                    104670918806530,
+                    107924336095497,
+                    124873680586842,
+                    86737444533086,
+                    92388505930092,
+                    73967463263511,
+                    130218672856364,
+                    81948407225130,
+                    108583111430216,
+                    126382281246800,
+                    129537448663834,
+                    89878260337125,
+                    93689376981330,
+                    97268483301258,
+                    133164996026809,
+                    82240516487724,
+                    74916611806140,
+                    131482031358202,
+                    78432978348925,
+                    87206656025875,
+                    106224186533171,
+                    70732467374029,
+                    71044539533723,
+                    82817719617629,
+                    101798446727941,
+                    84260671752098,
+                    81951534649855,
+                    81291088001806,
+                    134519973210023,
+                    118073963654342,
+                    102352712905281,
+                    77426975936136,
+                    137067111307541,
+                    84978754222016,
+                    76879009349946,
+                    123923036918809,
+                    120427201424782
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/DidiCamel2x2.png"
+                },
+                {
+                  "name": "Celestial / Aura",
+                  "replace_ids": [
+                    135518076656619
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/CelestialCircle.png"
+                },
+                {
+                  "name": "Celestial / Text",
+                  "replace_ids": [
+                    130180746616853
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/CelestialText.png"
+                },
+                {
+                  "name": "Celestial / Roar1",
+                  "replace_ids": [
+                    75155743723018
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/Ring1.png"
+                },
+                {
+                  "name": "Celestial / Roar2",
+                  "replace_ids": [
+                    80108560007745
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/Ring2.png"
+                },
+                {
+                  "name": "Celestial / Ring1",
+                  "replace_ids": [
+                    87918571663138
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/Ring3.png"
+                },
+                {
+                  "name": "Celestial / Ring2",
+                  "replace_ids": [
+                    121912560842865
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/Ring4.png"
+                },
+                {
+                  "name": "Celestial / IntroRing1",
+                  "replace_ids": [
+                    77872214604942
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/IntroRing1.png"
+                },
+                {
+                  "name": "Celestial / IntroRing2",
+                  "replace_ids": [
+                    140513805731623
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/IntroRing2.png"
+                },
+                {
+                  "name": "Celestial / 2 x 2",
+                  "replace_ids": [
+                    80647817729561,
+                    116226727751703,
+                    97325643000790,
+                    123310313419078,
+                    128975074080545
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/DidiCamel2x2.png"
+                },
+                {
+                  "name": "Celestial / 1x1",
+                  "replace_ids": [
+                    92399944227029
+                  ],
+                  "mode": "cdn",
+                  "enabled": false,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/DidiCamel1x1.png"
+                },
+                {
+                  "name": "Didi Camel / Blast",
+                  "replace_ids": [
+                    136447455779823
+                  ],
+                  "mode": "cdn",
+                  "enabled": true,
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Audio/didicamelblast.ogg"
+                }
+              ]
             }
           ]
         },
