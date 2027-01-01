@@ -724,31 +724,31 @@
                   "mode": "cdn",
                   "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Audio/didicamelblast.ogg"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "name": "Celestial_FinalStand",
-              "expanded": false,
-              "children": [
-                {
-                  "name": "Celestial Final Stand / Didi White",
-                  "replace_ids": [
-                    96922810732746
-                  ],
-                  "mode": "cdn",
-                  "enabled": true,
-                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Celestial_FinalStand/splash-didiWhite.png"
                 },
                 {
-                  "name": "Celestial Final Stand / Didi",
-                  "replace_ids": [
-                    71448479269916
-                  ],
-                  "mode": "cdn",
-                  "enabled": true,
-                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Celestial_FinalStand/splash-didi.png"
+                  "type": "group",
+                  "name": "Celestial Final Stand",
+                  "expanded": false,
+                  "children": [
+                    {
+                      "name": "Celestial Final Stand / Didi White",
+                      "replace_ids": [
+                        96922810732746
+                      ],
+                      "mode": "cdn",
+                      "enabled": true,
+                      "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Celestial_FinalStand/splash-didiWhite.png"
+                    },
+                    {
+                      "name": "Celestial Final Stand / Didi",
+                      "replace_ids": [
+                        71448479269916
+                      ],
+                      "mode": "cdn",
+                      "enabled": true,
+                      "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Celestial_FinalStand/splash-didi.png"
+                    }
+                  ]
                 }
               ]
             }
