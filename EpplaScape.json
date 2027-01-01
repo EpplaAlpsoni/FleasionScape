@@ -765,7 +765,7 @@
                 140032934505479
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Baby/Images/WegaIconY.png"
             },
             {
@@ -774,7 +774,7 @@
                 72716961522352
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Baby/Images/Wega3.png"
             },
             {
@@ -783,7 +783,7 @@
                 112638554077831
               ],
               "mode": "cdn",
-              "enabled": true,
+              "enabled": false,
               "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Baby/Images/WegaTrans.png"
             },
             {
