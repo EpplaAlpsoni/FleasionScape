@@ -308,7 +308,7 @@
               "expanded": false,
               "children": [
                 {
-                  "name": "Celestial / 4 x 4",
+                  "name": "Celestial / 2 x 2 (Main)",
                   "replace_ids": [
                     126073513475217,
                     97008219528635,
@@ -516,7 +516,7 @@
               "expanded": false,
               "children": [
                 {
-                  "name": "Celestial / 4 x 4",
+                  "name": "Celestial / 2 x 2 (Main)",
                   "replace_ids": [
                     126073513475217,
                     97008219528635,
@@ -620,7 +620,7 @@
                   ],
                   "mode": "cdn",
                   "enabled": false,
-                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Nameless%20Deity/Celestial4x4.png"
+                  "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Images/Didi%20Camel/DidiCamel2x2.png"
                 },
                 {
                   "name": "Celestial / Aura",
