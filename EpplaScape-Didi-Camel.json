@@ -722,7 +722,7 @@
                     136447455779823
                   ],
                   "mode": "cdn",
-                  "enabled": false,
+                  "enabled": true,
                   "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Celestial/Audio/didicamelblast.ogg"
                 }
               ]
