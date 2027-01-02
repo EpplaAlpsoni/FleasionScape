@@ -806,6 +806,15 @@
               "cdn_url": ""
             },
             {
+              "name": "Baby Charge/Attack",
+              "replace_ids": [
+                93495403590200
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": ""
+            },
+            {
               "type": "group",
               "name": "VB Baby",
               "expanded": true,
