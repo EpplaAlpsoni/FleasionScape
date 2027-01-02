@@ -1050,6 +1050,15 @@
               "mode": "cdn",
               "enabled": true,
               "cdn_url": "https://imglink.cc/cdn/_BJ-yI-AFM.png"
+            },
+            {
+              "name": "Mart / Mart Sprite Final",
+              "replace_ids": [
+                137037151251308
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Mart/Images/martfinal-sprite.png"
             }
           ]
         },
