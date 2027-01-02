@@ -815,6 +815,15 @@
               "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Baby/Images/Wega2.png"
             },
             {
+              "name": "Baby Scream",
+              "replace_ids": [
+                131336017076853
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Baby/Audio/wega-charge.mp3"
+            },
+            {
               "type": "group",
               "name": "VB Baby",
               "expanded": true,
