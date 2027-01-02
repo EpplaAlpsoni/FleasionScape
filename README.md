@@ -12,3 +12,21 @@ Add these Final Stand IDs later:
 ## Known issue
 
 Normal Baby is currently broken and will be fixed whenever I feel like it.
+
+## MARTIDS
+
+- `111367560022522`
+- `99475957468345`
+- `80341189123111`
+- `90673195709125`
+- `137037151251308`
+- `109679676622808`
+
+## BABY IDS
+
+- `111367560022522`
+- `99475957468345`
+- `80341189123111`
+- `90673195709125`
+- `137037151251308`
+- `109679676622808`
