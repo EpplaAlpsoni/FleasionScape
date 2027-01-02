@@ -876,7 +876,8 @@
                 {
                   "name": "VB Baby Scream",
                   "replace_ids": [
-                    96784468970979
+                    96784468970979,
+                    113444728067532
                   ],
                   "mode": "cdn",
                   "enabled": true,
