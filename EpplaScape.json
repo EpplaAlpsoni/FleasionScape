@@ -1038,7 +1038,8 @@
             {
               "name": "Mart / Mart Icon",
               "replace_ids": [
-                99059821535426
+                99059821535426,
+                71458384515363
               ],
               "mode": "cdn",
               "enabled": true,
