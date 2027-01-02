@@ -1070,6 +1070,17 @@
               "mode": "cdn",
               "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Mart/Images/martfinal-sad-sprite.png"
+            },
+            {
+              "name": "Mart / Mart Sprite Sad",
+              "replace_ids": [
+                99475957468345,
+                80341189123111,
+                90673195709125
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Mart/Images/martsad-sprite.png"
             }
           ]
         },
