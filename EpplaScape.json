@@ -1106,7 +1106,7 @@
                 80343099732651
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Cadence/Images/EnrageArms.png"
             },
             {
@@ -1115,7 +1115,7 @@
                 117456091308612
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Cadence/Images/CadenceIcon.png"
             },
             {
@@ -1124,7 +1124,7 @@
                 121511262610194
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Cadence/Images/CadenceSprite.png"
             },
             {
@@ -1134,7 +1134,7 @@
                 126991764139006
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Cadence/Images/Instrument.png"
             },
             {
@@ -1143,7 +1143,7 @@
                 139681064080998
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Cadence/Images/EnrageStart.png"
             },
             {
@@ -1152,7 +1152,7 @@
                 96655129435876
               ],
               "mode": "cdn",
-              "enabled": false,
+              "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Cadence/Images/EnrageEyeIdle.png"
             }
           ]
