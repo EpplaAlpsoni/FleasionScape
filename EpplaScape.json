@@ -1154,6 +1154,16 @@
               "mode": "cdn",
               "enabled": true,
               "cdn_url": "https://raw.githubusercontent.com/EpplaAlpsoni/FleasionScape/refs/heads/main/Enemies/Cadence/Images/EnrageEyeIdle.png"
+            },
+            {
+              "name": "Cadence / Harp/Violin Ambience",
+              "replace_ids": [
+                83092046949406,
+                92763019430994
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": ""
             }
           ]
         }
