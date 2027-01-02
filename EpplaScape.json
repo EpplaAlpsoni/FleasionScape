@@ -797,6 +797,15 @@
               "cdn_url": ""
             },
             {
+              "name": "Baby Aggro",
+              "replace_ids": [
+                85815662524472
+              ],
+              "mode": "cdn",
+              "enabled": false,
+              "cdn_url": ""
+            },
+            {
               "type": "group",
               "name": "VB Baby",
               "expanded": true,
